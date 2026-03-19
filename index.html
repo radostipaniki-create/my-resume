@@ -1,0 +1,214 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+
+    <!-- Здесь шапка с инфой. Тайтл — название страницы. Всё остальное — подключаем шрифт гугля Noto Sans. Если надо поменять, то это в цсс уже. Какой-нибудь кодой в вс-коде можно сделать-->
+    <!-- По тексту. &nbsp; — это неразрывные пробелы-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слава Лазарев. Портфолио редактора</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main">
+        <div class="container">
+            <div class="layout">
+                <!-- Сайдбар с фоткой-->
+                <aside class="sidebar">
+                    <img src="img/face.png" style="max-width: 100px; padding-bottom: 10px;" alt="Страница спецпроекта по Figma. На скриншоте 4 плашки со ссылками на часть статей.">
+                    <h2 class="sidebar-title">Слава Лазарев, <br>редактор</h2>
+                    <p class="section-text">Пишу и&nbsp;редактирую тексты, верстаю промостраницы, руковожу авторами.</p>
+                    <p class="section-text">Умею в&nbsp;фигму, фотошоп, премьер, эксель и&nbsp;немного в&nbsp;конструктивный рисунок.</p>
+                    <p class="section-text"><a href="t.me/zutessu" target="_blank">телеграм&nbsp;— @zutessu</a></p>
+                    <p class="section-text"><a href="mailto:zutessutessu@yandex.ru">почта&nbsp;— zutessutessu@yandex.ru</a></p>
+
+                </aside>
+
+                <div class="content">
+                
+                    <!-- Секция = один проект\описание конторы-->
+                    <section class="section">
+                    <!-- H1 — место работы -->
+                        <h1 class="section-title">Журнал о&nbsp;дизайне и&nbsp;искусстве «поле»</h1>
+                        <p class="section-text">Бывший Skillbox Media. Рассказываем об&nbsp;актуальном и&nbsp;современном дизайне, искусстве и&nbsp;культуре.</p>
+                        <p class="section-text">Отредактировал и&nbsp;выпустил 150 своих и&nbsp;примерно 600 авторских текстов: спецпроекты, кейсы, интервью, руководства.</p>
+                        <p class="section-text"><a href="https://t.me/poledsgn" target="_blank">Телеграм</a>&nbsp;— <a href="https://vk.com/poledsgn" target="_blank">ВК</a>&nbsp;— <a href="https://skillbox.ru/media/design/" target="_blank">Сайт (бывший)</a></p>
+                    </section>
+
+
+                    <!-- Секция с проектом -->
+                    <section class="section">
+                        <h2 class="section-title">Спецпроекты</h2>
+                        <p class="section-text"><b>Самоучитель по&nbsp;Figma.</b> Сформировал стиль инструкций внутри издания, написал каждый текст, записывал видео, готовил короткие видео для&nbsp;соцсетей, поддерживал актуальность информации. </p>
+                        <p class="section-text">К&nbsp;нам в&nbsp;редакцию часто приходили благодарности об&nbsp;этом спецпроекте: от&nbsp;коллег со&nbsp;стороны, кураторов Skillbox, наших читателей.</p>
+                    
+                        
+                    <!-- Картинка с подписью внутри ссылки — чтобы вся конструкция работала как кнопка. Таргет-бланк = чтобы открывалось в новой вкладке браузера -->   
+                        <a href="https://skillbox.ru/media/design/samouchitel-po-figma/" target="_blank" class="figure">
+                            <!-- здесь путь до картинки из папки img-->
+                            <img src="img/figma.png" alt=" ">
+                            <!-- подпись -->
+                            <span class="caption">Большой гид для самостоятельного изучения Figma</span>
+                        </a>
+                    </section>
+
+
+                    <section class="section">
+                        <p class="section-text"><b>«Режим самосохранения».</b> Сборник коротких интервью о&nbsp;том, как дизайнеры и&nbsp;арт-директоры справлялись с&nbsp;кризисом февраля 2022 года.</p>
+                        <a href="https://skillbox.ru/media/design/samouchitel-po-figma/" target="_blank" class="figure">
+                            <img src="img/rejim.png" alt="Страница спецпроекта по Figma. На скриншоте 4 плашки со ссылками на часть статей.">
+                            <span class="caption">Как февраль изменил дизайн в&nbsp;России</span>
+                        </a>
+                    </section>
+
+
+                    <!-- Секция с проектом без картинок -->
+                    <section class="section">
+                        <h2 class="section-title">Кейсы</h2>
+                        <p class="section-text">Помогал студиям и&nbsp;агентствам рассказать о&nbsp;своих проектах в&nbsp;поле: проводил интервью, направлял повествование, выстраивал визуальную историю. </p>
+                        <p class="section-text"><b>Maryco.</b> Вместе с&nbsp;командой дизайнеров студии сделали много клёвых выпусков: о&nbsp;рабочих процессах, дизайнерских проектах, проектировании интерфейсов. </p>
+                        
+                        
+                    <!-- если внутри пункта списка есть ссылка, то она автоматом расширяется на весь пункт. внутри <a> можно указывать только то, что надо для обратной связи выделить -->      
+                        <ul>
+                            <li><a href="skillbox.ru/media/design/podonki-works-posters/" target="_blank">Проект podonki works</a>: плакаты как испытание и&nbsp;эксперимент.</li>
+                            <li><a href="https://skillbox.ru/media/design/designer-collabs/" target="_blank">Коллаборации дизайнеров</a>: лид‑дизайнер о&nbsp;том, как выстроить эффективные процессы в&nbsp;студии.</li>
+                            <li><a href="https://skillbox.ru/media/design/maryco-lettering-for-designers/" target="_blank">Зачем дизайнеру рисовать шрифты</a>: колумнисты maryco о&nbsp;том, как это помогает расти дизайнерам.</li>
+                        </ul>
+                    </section>
+
+
+
+                    <section class="section">
+                        <p class="section-text"><b>Flowwow.</b> Помог ребятам рассказать про совместную работу дизайнеров и разработчиков и собрали кейс про адаптацию нового фирменного стиля под интерфейс мобильного приложения. </p>
+                        <ul>
+                            <li><a href="https://skillbox.ru/media/design/flowwow-about-app-branding/" target="_blank">Ребрендинг приложения Flowwow</a>: как встраивать сложные графические решения в интерфейсы приложений.</li>
+                            <li><a href="https://skillbox.ru/media/design/design-and-code-friends/" target="_blank">Дизайн vs фронтенд</a>: секреты win‑win‑взаимодействия.</li>
+                        </ul>
+                    </section>
+
+
+
+
+                    <section class="section">
+                        <p class="section-text"><b>G8.</b> Провели два созвона с командой Vosk, поговорили об оформлении G8 2023 года и будущем профессии. </p>
+                        <ul>
+                            <li><a href="https://skillbox.ru/media/design/g8-vosk-style/" target="_blank">«Айдентика будущего»</a>: студия VOSK о фирстиле G8 2023.</li>
+                        </ul>
+                    </section>
+
+
+
+
+                    <section class="section">
+                        <p class="section-text"><b>NZHL.</b> Душнейший, но очень интересный кейс обновления интерфейса новозеландского банка. </p>
+                        <ul>
+                            <li><a href="https://skillbox.ru/media/design/new-zealand-nzhl/" target="_blank">Новый интерфейс на старых рельсах</a>: редизайн личного кабинета банка из Новой Зеландии.</li>
+                        </ul>
+                    </section>
+
+
+
+                    <section class="section">
+                    <h2 class="section-title">Другие материалы</h2>
+                    <p class="section-text">Кроме спецпроектов и&nbsp;кейсов сделал в&nbsp;поле много других статей: разборы, интервью, руководства, подборки, SEO.</p>
+                        <ul>
+                            <li><a href="https://skillbox.ru/media/design/clothes-in-video-games/" target="_blank">Одежда в&nbsp;играх.</a> Рассказали на&nbsp;примерах кейсов, как создавали одежду в&nbsp;Mass Effect, Dishonored, Control.</li>
+                            <li><a href="https://skillbox.ru/media/design/pablikart-v-rossii-kak-khudozhniku-vyyti-na-gorodskuyu-stsenu/" target="_blank">Паблик-арт.</a> Большой обзор художественной сферы. Вместе с&nbsp;автором рассказали, к&nbsp;чему нужно быть готовым и&nbsp;как договориться с&nbsp;администрацией.</li>
+                            <li><a href="https://skillbox.ru/media/design/interview-yuri-gordon/" target="_blank">Интервью с&nbsp;Юрием Гордоном.</a> О&nbsp;типографике, задачах шрифта и&nbsp;«идеальном» решении шрифтовой задачи.</li>
+                            <li><a href="https://skillbox.ru/media/design/interview-vladimir-lifanov/" target="_blank">Интервью с&nbsp;Владимиром Лифановым.</a> О&nbsp;ценности фирстиля для клиента, ограничениях и&nbsp;отношении к&nbsp;работе.</li>
+                        </ul>
+
+                        <p class="section-text">Также следил за&nbsp;руководствами в&nbsp;издании: придумал правила оформления и&nbsp;редактуры, подгонял материалы под общий формат, и&nbsp;при необходимости следил за&nbsp;актуальностью текстов.</p>
+                        <ul>
+                            <li><a href="https://skillbox.ru/media/design/kak_nauchitsya_risovat_nabrosok_cheloveka/" target="_blank">Наброски.</a> Подробный гайд, как начать рисовать людей. Объяснили основы и&nbsp;выстроили план для самостоятельного обучения. </li>
+                            <li><a href="https://skillbox.ru/media/design/pre-press-basics/" target="_blank">Препресс.</a> Помог автору оформить все её знания о&nbsp;том, как правильно готовить макеты к&nbsp;печати.</li>
+                            <li><a href="https://skillbox.ru/media/design/lightroom-basics-exposure/" target="_blank">Лайтрум.</a> Вместе с&nbsp;куратором Skillbox собрали серию подробных гайдов, как правильно красить фотки.</li>
+                        </ul>
+                    </section>
+
+
+
+                    <section class="section">
+                        <h1 class="section-title">Бюро Горбунова</h1>
+                        <p class="section-text">Дизайн-бюро, в&nbsp;котором проектируют продукты, выпускают книги и&nbsp;делают школу.</p>
+                        <p class="section-text">Здесь выпустил три книги, помогал выпускать видео-советы Артёма, собирал быстрые прототипы промостраниц.</p>
+                        <p class="section-text">Писал и&nbsp;редактировал: анонсы книг, рассылку о&nbsp;кофе, новости с&nbsp;запусками новых продуктов Бюро Горбунова, лекцию о&nbsp;фигме для подготовительных курсов Школ бюро.</p>
+                    </section>
+
+
+                    <section class="section">
+                        <h2 class="section-title">Учебник «Японский язык без страха»</h2>
+                        <p class="section-text">Верстал книгу и отлаживал промостраницу, выпускал анонсы и рассылки с рассказами о новых главах, редактировал черновик автора. </p>
+                        <p class="section-text">Специально для книги придумал и спроектировал формат достижений — читатели проходят тест внутри книги и в награду получают «медальку» с интересным фактом о Японии.</p>
+                        <a href="https://bureau.ru/projects/book-japanese/" target="_blank" class="figure">
+                            <img src="img/bureau_jap.png" alt=" ">
+                            <span class="caption">Промостраница учебника «Японский язык без страха»</span>
+                        </a>
+                    </section>
+
+
+
+                    <section class="section">
+                        <h2 class="section-title">Брошюры «Русская икона» и «Поэты Серебряного века»</h2>
+                        <p class="section-text">Входят в состав полки «Быстрый старт в искусстве». Верстал и редактировал брошюры, писал анонсы. </p>
+                        <a href="https://bureau.ru/projects/bookshelf-levelone/" target="_blank" class="figure">
+                            <img src="img/levelone.png" alt=" ">
+                            <span class="caption">Промостраница полки «Быстрый старт в искусстве»</span>
+                        </a>
+                    </section>
+
+
+
+
+                    <section class="section">
+                        <h2 class="section-title">Ютуб-канал Бюро Горбунова</h2>
+                        <p class="section-text">С&nbsp;2018 по&nbsp;2021 год работал над ютуб-каналом бюро. Составлял задания для монтажёров, натаскивал стажёров, придумывал обложки. Также придумывал сценарии концовок и&nbsp;наводил юмор:</p>
+                        <ul>
+                            <li><a href="https://www.youtube.com/watch?t=484&v=kBvj2dpVGSo&feature=youtu.be" target="_blank">концовка с&nbsp;Илоном Маском;</a></li>
+                            <li><a href="https://www.youtube.com/watch?t=464&v=WIFG_yQMCz8&feature=youtu.be" target="_blank">концовка с&nbsp;примером согласования замечаний у&nbsp;А.&nbsp;Г.;</a></li>
+                            <li><a href="https://www.youtube.com/watch?t=333&v=P0YUjZ-5sC4&feature=youtu.be" target="_blank">Эм-эл-джи концовка с&nbsp;песней «Супергут»;</a></li>
+                        </ul>
+
+                        <p class="section-text">Иногда монтажил сам. Например:</p>
+                        <ul>
+                            <li><a href="https://www.youtube.com/watch?v=L0hyEvqbj9g&feature=youtu.be" target="_blank">целый ролик «Сказка о&nbsp;Пете, толстом ребёнке, и&nbsp;о&nbsp;Симе, который тонкий»;</a></li>
+                            <li><a href="https://www.youtube.com/watch?t=640&v=BKypqgkBVgw&feature=youtu.be" target="_blank">концовка с&nbsp;коктейлями.</a></li>
+                        </ul>
+                        <p class="section-text">Написал сценарий и&nbsp;сделал раскадровку к&nbsp;клипу «Пандемия»:</p>
+                        
+                        <div class="video-wrapper">
+                            <!-- ютубовский эмбед работает хитрожопо. чтобы не париться, меняйте только src="..." из эмбеда. Оболочка   <div class="video-wrapper"> вокруг видоса должна быть обязательно-->
+                            <iframe src="https://www.youtube.com/embed/00sTUu2C_Gc?si=rbEhkv0i6A_RRs2P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </section>
+
+
+
+
+                    <section class="section">
+                        <h1 class="section-title">Журнал «Кто студент»</h1>
+                        <p class="section-text">Полгода руководил студенческим журналом школ бюро.</p>
+                        <p class="section-text">Любимые выпуски:</p>
+                        <ul>
+                            <li><a href="https://ktostudent.ru/sergey-chikin/" target="_blank">Сергей Чикин. Иконочный король.</a></li>
+                            <li><a href="https://ktostudent.ru/rodion-skryabin/" target="_blank">Родион Скрябин. Не делайте говно.</a></li>
+                            <li><a href="https://ktostudent.ru/luda-sarycheva-pod/" target="_blank">Подкаст #3. Людмила Сарычева.</a></li>
+                            <li><a href="https://ktostudent.ru/maria-nechaeva-photoshop/" target="_blank">Мария Нечаева. Обтравка в&nbsp;фотошопе.</a></li>
+
+                        </ul>
+                    </section>
+
+
+                    
+
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
